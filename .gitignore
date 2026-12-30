@@ -1,0 +1,23 @@
+# Public source snapshots only. Keep local evidence and independent trees private.
+/AGENTS.md
+/LOCAL_HANDOFF.md
+/DistServe-*/
+/DistServe/GPU/Original/
+/DistServe/GPU/Archives/
+/Mooncake/GPU/Mooncake_Baseline_*/
+/Mooncake/GPU/*.sha256
+**/.venv/
+**/__pycache__/
+*.pyc
+*.local.json
+*.zip
+*.docx
+*.log
+*.jsonl
+*.parquet
+*.safetensors
+*.pem
+*.key
+.env*
+logs/
+results/

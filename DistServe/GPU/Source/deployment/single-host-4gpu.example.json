@@ -1,0 +1,17 @@
+{
+  "model_id": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "model_path": "/models/Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+  "ray_address": "127.0.0.1:6379",
+  "cross_node": {
+    "prefill_node_id": "generated-at-startup",
+    "decode_node_id": "generated-at-startup",
+    "prefill_resource": "distserve_prefill",
+    "decode_resource": "distserve_decode",
+    "gpu_model": "RTX 3090",
+    "init_method": "tcp://127.0.0.1:29501",
+    "timeout_s": 180
+  },
+  "max_tokens": 32,
+  "max_context": 2048
+}
